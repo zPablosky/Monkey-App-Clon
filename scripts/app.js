@@ -151,6 +151,8 @@ function updateStatistics() {
 
 // BOTONES DE NAVEGACIÓN
 
+activeStylesModals($container_Home, $container_Category, $container_Game)
+
 $buttonStartGame.addEventListener('click', () => {
     activeStartButton($container_Home, $container_Category, $container_Game)
  })
@@ -164,5 +166,6 @@ $navbarReturnHome.addEventListener('click', () => {
     resetGame();
     activeStylesModals($container_Home, $container_Category, $container_Game);
 });
+
 
 renderCardsCategoryApi();
