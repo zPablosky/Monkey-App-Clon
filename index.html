@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeedKey Test | Pablodev</title>
+    <link rel="stylesheet" href="/style/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <div class="container_Home" >
+        <header>
+            <span>MonkeyType Clone</span>
+            Test your typing speed with precision and style
+        </header>
+
+        <main>
+            <button class="buttonStartGame">Start Game</button>
+        </main>
+
+        <footer>
+            <div class="card_Home">
+                Programming
+                <span>85 WPM</span>
+                <span>90% accuracy</span>
+            </div>
+            <div class="card_Home">
+                Common Words
+                <span>72 WPM</span>
+                <span>87% accuracy</span>
+            </div>
+            <div class="card_Home">
+                Famous Quotes
+                <span>68 WPM</span>
+                <span>76% accuracy</span>
+            </div>
+        </footer>
+    </div>
+
+    <div class="container_Category" >
+        <header>
+            <nav>
+                <div class="navbarReturnHome">
+                    <i class="ri-arrow-left-long-line"></i> 
+                    Back to Start
+                </div>
+            </nav>
+            
+            <div class="title_Header">
+                <span>Choose Your Challenge</span>
+                Select a category to test your typing speed
+            </div>
+        </header>
+
+        <main class="containerCardsCategory">
+            <!-- <div class="card_Category">
+                <div class="card_id">1</div>
+                <div class="info_Card_Category">
+                    <span>Programacion</span>
+                    Keywords, functions, and common syntax.
+                </div>
+
+                <div class="footer_Card_Category">
+                    <span>47 words</span>
+                    <button>Select <i class="ri-arrow-right-long-line"></i></button>
+                </div>
+            </div> -->
+        </main>
+    </div>
+
+    <div class="container_Game" >
+        <nav class="navbar">
+            <div class="exit_game">
+                <i class="ri-arrow-left-long-line"></i> 
+                Exit Game
+            </div>
+
+            <div class="title_Category_Game">
+                <span class="title_Game"></span>
+            </div>
+
+            <div class="time_Progress_Game">
+                <span class="time_Game"></span>
+                Time remaining
+            </div>
+        </nav>
+
+        <div class="container_statistics">
+            <div class="words_statistic">
+                <span class="word_Correct">0</span>
+                Correct
+            </div>
+            <div class="words_statistic">
+                <span class="word_Incorrect">0</span>
+                Errors
+            </div>
+            <div class="words_statistic">
+                <span class="wordPorcentaje">0%</span>
+                Progress
+            </div>
+        </div>
+
+        <div class="container_GameTextComplete">
+            <header>
+                <span>Type the text below</span>
+                Start typing to begin
+            </header>
+
+            <div class="container_Text">
+                
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/scripts/app.js"></script>
+</body>
+</html>

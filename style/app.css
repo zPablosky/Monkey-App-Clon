@@ -1,0 +1,302 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: rgb(32, 32, 34);
+}
+
+.container_Home{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2em 0;
+    height: 80vh;
+}
+
+.container_Home header{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: rgb(143, 142, 142);
+    font-size: 1.5em;
+}
+
+.container_Home header span{
+    color: orange;
+    font-size: 3em;
+    font-weight: 600;
+}
+
+.container_Home main button{
+    border: none;
+    color: rgb(31, 30, 30);
+    background-color: orange;
+    border-radius: 8px;
+    padding: 16px 2.2rem;
+    font-size: 22px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.container_Home main button:hover{
+    background-color: rgb(248, 196, 99);
+    transition: all 0.3s ease;
+}
+
+.container_Home footer{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.container_Home footer .card_Home{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 4px;
+    text-align: center;
+    width: 260px;
+    height: 130px;
+    border: 1px solid rgba(148, 146, 146, 0.342);
+    border-radius: 12px;
+    padding: 16px;
+    color: orange;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.container_Home footer .card_Home span:nth-child(1){
+    color: rgb(202, 202, 202);
+    font-weight: 800;
+    font-size: 2.2em;
+}
+
+.container_Home footer .card_Home span:nth-child(2){
+    color: rgb(143, 142, 142);
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.container_Category{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2em 24px;
+    height: 80vh;
+}
+
+.container_Category .navbarReturnHome, 
+.container_Game .navbar .exit_game{
+    color: rgb(202, 202, 202);
+    font-size: 20px;
+    cursor: pointer;
+    transition: all .3s ease;
+    width: 150px;
+}
+
+.container_Category nav .navbarReturnHome:hover, 
+.container_Game .navbar .exit_game:hover{
+    color: rgb(143, 142, 142);
+    transition: all .3s ease;
+}
+
+.container_Category header{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    color: rgb(143, 142, 142);
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.container_Category header .title_Header{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.container_Category header span{
+    color: orange;
+    font-size: 3em;
+    font-weight: 800;
+}
+
+.container_Category main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding: 2em 0px;
+    margin-top: 10em;
+}
+
+.container_Category main .card_Category{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    border: 1px solid rgba(148, 146, 146, 0.342);
+    border-radius: 12px;
+    padding: 20px 24px;
+    width: 280px;
+    height: 230px;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.container_Category main .card_Category:hover{
+    background-color: rgba(255, 166, 0, 0.034);
+    transition: all .3s ease;
+}
+
+.container_Category main .card_Category .card_id{
+    background-color: rgba(255, 166, 0, 0.055);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: orange;
+    font-weight: 700;
+    font-size: 22px;
+}
+
+.container_Category main .card_Category .info_Card_Category{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    color: rgb(143, 142, 142);
+}
+
+.container_Category main .card_Category .info_Card_Category span{
+    color: rgb(202, 202, 202);
+    font-size: 1.4em;
+    font-weight: 600;
+}
+
+.container_Category main .card_Category .footer_Card_Category{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container_Category main .card_Category .footer_Card_Category span{
+    color: rgb(143, 142, 142);
+    font-size: 18px;
+}
+
+.container_Category main .card_Category .footer_Card_Category button{
+    color: orange;
+    background-color: transparent;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.container_Game{
+    display: flex;
+    flex-direction: column;
+    gap: 4em;
+    padding: 1em 24px;
+    height: 80vh;
+}
+
+.container_Game .navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container_Game .navbar .title_Category_Game span{
+    color: rgb(202, 202, 202);
+    font-size: 2em;
+    font-weight: 600;
+}
+
+.container_Game .navbar .time_Progress_Game{
+    display: flex;
+    flex-direction: column;
+    color: rgb(143, 142, 142);
+}
+
+.container_Game .navbar .time_Progress_Game span{
+    display: flex;
+    justify-content: right;
+    font-size: 2em;
+    font-weight: 600;
+    color: orange;
+}
+
+.container_Game .container_statistics{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 120px;
+    align-items: center;
+    gap: 16px;
+    margin-top: 15px;
+}
+
+.container_Game .container_statistics .words_statistic{
+    display: flex;
+    flex-direction: column;
+    place-content: center;
+    border: 1px solid rgba(148, 146, 146, 0.342);
+    border-radius: 12px;
+    padding: 24px;
+    height: 100px;
+    text-align: center;
+    color: rgb(143, 142, 142);
+    font-size: 18px;
+}
+
+.container_Game .container_statistics .words_statistic span{
+    color: orange;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.container_GameTextComplete {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    padding-bottom: 2em;
+}
+
+.container_GameTextComplete header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(143, 142, 142);
+}
+
+.container_GameTextComplete header span{
+    color: rgb(175, 175, 175);
+    font-weight: 500;
+}
+
+.container_GameTextComplete .container_Text{
+    border: 1px solid rgba(148, 146, 146, 0.342);
+    border-radius: 10px;
+    color: rgb(202, 202, 202);
+    font-weight: 600;
+    font-size: 20px;
+    padding: 32px 3rem;
+    text-align: left;
+}
+
+.display_Modal {
+    display: none;
+}
+
+.letter_Correct {
+    color: green;
+}
+
+.letter_Incorrect {
+    color: red;
+}

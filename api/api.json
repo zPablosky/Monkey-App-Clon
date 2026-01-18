@@ -1,0 +1,74 @@
+{
+  "categorias_monkey_test": [
+    {
+      "id": 1,
+      "titulo": "Programacion",
+      "texto": "La programacion es el arte de transformar ideas en algoritmos logicos. No se trata solo de escribir lineas de codigo en un editor, sino de resolver problemas complejos mediante la abstraccion, el uso de estructuras de datos eficientes y la optimizacion de recursos para que el software sea escalable y mantenible a largo plazo.",
+      "dificultad": "Media",
+      "segundos_estimados": 5
+    },
+    {
+      "id": 2,
+      "titulo": "Ciberseguridad",
+      "texto": "En un mundo interconectado, la seguridad informatica se ha vuelto una prioridad critica. Los expertos deben anticiparse a las vulnerabilidades de dia cero, implementar protocolos de cifrado robustos y concienciar a los usuarios sobre los peligros del phishing y la ingenieria social para proteger la integridad de los datos sensibles.",
+      "dificultad": "Dificil",
+      "segundos_estimados": 80
+    },
+    {
+      "id": 3,
+      "titulo": "Naturaleza",
+      "texto": "Los ecosistemas terrestres mantienen un equilibrio delicado donde cada especie cumple un rol fundamental. Desde los microorganismos del suelo hasta los grandes depredadores, la biodiversidad garantiza que los ciclos de nutrientes y el agua funcionen correctamente, permitiendo que la vida prospere frente a los cambios climaticos globales.",
+      "dificultad": "Facil",
+      "segundos_estimados": 85
+    },
+    {
+      "id": 4,
+      "titulo": "Inteligencia Artificial",
+      "texto": "La inteligencia artificial moderna utiliza redes neuronales profundas para procesar volumenes masivos de informacion. Estos modelos aprenden patrones complejos de forma autonoma, permitiendo avances en medicina, traduccion automatica y conduccion autonoma, aunque tambien plantean debates eticos sobre la privacidad y el reemplazo de la labor humana.",
+      "dificultad": "Dificil",
+      "segundos_estimados": 70
+    },
+    {
+      "id": 5,
+      "titulo": "Gastronomia",
+      "texto": "La alta cocina es una disciplina que exige precision matematica y una gran sensibilidad artistica. Cada ingrediente debe ser seleccionado con cuidado, respetando los tiempos de coccion y las temperaturas exactas para resaltar los sabores naturales, creando una armonia perfecta entre la tradicion culinaria y las tecnicas de vanguardia.",
+      "dificultad": "Facil",
+      "segundos_estimados": 75
+    },
+    {
+      "id": 6,
+      "titulo": "Historia",
+      "texto": "El analisis de la Revolucion Industrial nos permite entender como la tecnologia cambio radicalmente la estructura social del siglo diecinueve. El paso de la produccion artesanal a la mecanizacion en las fabricas impulso el crecimiento de las ciudades, pero tambien genero desafios laborales que dieron origen a los movimientos sociales modernos.",
+      "dificultad": "Media",
+      "segundos_estimados": 80
+    },
+    {
+      "id": 7,
+      "titulo": "Astronomia",
+      "texto": "La exploracion del espacio profundo ha revelado fenomenos asombrosos como los agujeros negros y las supernovas. A traves de telescopios espaciales, los cientificos pueden observar la luz emitida hace miles de millones de años, lo que nos permite reconstruir la historia del universo desde el Big Bang hasta la formacion de nuestro sistema solar.",
+      "dificultad": "Media",
+      "segundos_estimados": 85
+    },
+    {
+      "id": 8,
+      "titulo": "Videojuegos",
+      "texto": "La industria del gaming combina musica, narrativa visual y mecanicas interactivas para ofrecer experiencias unicas. El desarrollo de un titulo exitoso requiere la colaboracion de artistas, programadores y diseñadores de niveles que trabajan juntos para crear mundos persistentes donde el jugador puede explorar y tomar decisiones con consecuencias reales.",
+      "dificultad": "Facil",
+      "segundos_estimados": 70
+    },
+    {
+      "id": 9,
+      "titulo": "Literatura",
+      "texto": "La narrativa contemporanea a menudo explora la complejidad del alma humana a traves de metaforas ricas y estructuras no lineales. Un buen autor no solo cuenta una historia, sino que invita al lector a cuestionar sus propios valores, utilizando el lenguaje como una herramienta para capturar la esencia de la experiencia cotidiana y lo extraordinario.",
+      "dificultad": "Media",
+      "segundos_estimados": 80
+    },
+    {
+      "id": 10,
+      "titulo": "Hardware",
+      "texto": "La arquitectura de computadoras se basa en la comunicacion constante entre el procesador, la memoria RAM y los dispositivos de almacenamiento. El rendimiento optimo depende de factores como la frecuencia de reloj, el ancho de banda del bus de datos y la eficiencia de la memoria cache para minimizar los cuellos de botella durante el procesamiento.",
+      "dificultad": "Dificil",
+      "segundos_estimados": 75
+    }
+  ]
+}
